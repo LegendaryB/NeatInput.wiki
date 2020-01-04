@@ -1,9 +1,9 @@
 # Overview
- [Quick start](Quick-start)	
+ [Quick Start](Quick-start)	
 
 # Windows
- [Quick start](Quick-start-windows)	
+ [Quick Start](Quick-start-windows)	
 
 
 # Linux
- [Quick start](Quick-start-linux)	
+ [Quick Start](Quick-start-linux)	
