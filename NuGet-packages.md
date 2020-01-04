@@ -1,0 +1,1 @@
+The NeatInput project consists of two NuGet packages. NeatInput.Windows contains the platform implementation for the Windows platform and NeatInput.Linux
