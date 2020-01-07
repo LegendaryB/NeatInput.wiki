@@ -1,0 +1,1 @@
+The mouse and keyboard hook are set using [SetWindowsHook](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-setwindowshookexa). When using the `Listen` method of the `InputSource` class a dedicated thread is created which is used to receive the input events. After the hooks are set a custom message loop is started which receives windows messages.
